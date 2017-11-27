@@ -1,0 +1,123 @@
+This network centers around a /Project Pool/, where ideas and projects are evaluated, approved and prioritized democratically by the network itself. This way, there will be no waiting for a specific person to find the time to research and determine whether a new idea is worthy of further development or not.
+
+In order for this Project Pool not to get flooded, there is a quantitative limitation on active projects and a standard procedure for how to submit, queue and evaluate new ideas.
+
+** Phase Description
+*** Submission
+    Each submission starts as an /Idea/ based on a template highlighting
+    the most important aspects of it. Depending on the type of idea, it
+    will form into a submission corresponding to a set of categories.
+
+    All submissions should include a "Proof of Concept"-type of milestone
+    before they are approved for development.
+
+    To keep things simple and progressive, a first Idea draft should be
+    very short and concise. It is then developed further as it (hopefully)
+    catches the interest and opinions of others.
+
+*** Evaluation
+    This is in a sense the power of the network. When a submission is
+    released, all member of the network can read it and make an evaluation
+    following a strict set of guidelines. Questions for further
+    clarification, counter arguments, suggestions or additional use cases,
+    etc. are all part of this process and is submitted as /Issues/.
+
+    Members will then collectively decide whether or not this is a valuable
+    project that they will actually /want to spend time/ working
+    on. Otherwise the project will eventually rot, take up space and waste
+    resources.
+
+*** Development
+    If a project makes it through the evaluation process, it is time to
+    start putting the idea into reality. What kind of roles (if any
+    specific ones are really necessary) will be set in the project can
+    vary greatly, but should be kept to an absolute minimum.
+
+    The point of this network is for any member to be able to work on any
+    project. For this to work, a predetermined and non-negotiable workflow
+    in combination with standardized and active documentation is key
+    during this phase.
+
+*** The Freezer
+    It is important to keep the Project Pool clean and active. Projects
+    that seem to die out or not lead where expected can be /Frozen/ until
+    further notice. This happens through /re-evaluation/ where strict
+    guidelines similar to the ones in evaluation phase are used to qualify
+    and evaluate a project to be frozen.
+
+    This makes sure that the projects in the pool are relevant, actively
+    worked on and yield positive results.
+
+    A frozen project is /Archived/, meaning it is open for people to read
+    but is closed for contribution. If a member have an idea or reason to
+    unfreeze a project, the idea/project can be /resubmitted/ with this new
+    piece of information or perspective.
+
+** Structure & Practice
+   A submission is created through a new repository with an idea draft
+   in the repository readme file, under a branch named "submission". This
+   draft is based on an existing template.
+
+   The /Idea/, is developed into a /Submission/ and is marked for
+   evaluation by making a "release tag" in the GitHub interface. Comments,
+   criticism and questions during the development of the submission and
+   evaluation phase are created as git /Issues/.
+
+   /Milestones/ are used with loose deadlines. If a milestone hasn't been
+   reached before it's deadline, it becomes subject for
+   re-evaluation. During this evaluation, the project may be /frozen/.
+
+*** Workflow Scenario
+    The network member John Doe has an idea about a web service that
+    converts simple text and markdown into PDFs with a predefined LaTeX
+    template. This template gives the text document (e.g a memo, project
+    description, change log...) a standardized, professional layout based
+    on a graphical profile.
+
+    To realize this idea, John takes the role of Project Manager and goes
+    through the following procedure:
+
+**** Phase I -- Submission
+    1. Create a new GitHub repository in the organization and create a new
+       branch called "submission". Copy the /Idea Template/ found in the
+       network's /Documents/ repository.
+
+    2. Fill out the template and announce the new Idea in the network.
+
+    3. Alone or with the help of other network members, develop the Idea
+       into a more detailed /Submission/ which highlights benefits,
+       technological suggestions and possibilities. This should not go
+       into detail about implementation or time planning, but is still
+       kept quite short and concise.
+
+    4. Create a GitHub /Pre-Release/ named "submission". This marks the
+       end of the submission phase.
+
+**** Phase II -- Evaluation
+
+**** Phase III -- Project Initialization
+     1. Assign necessary roles for the project. At minimum, each project
+        requires a Project Manager, which by default is the original
+        creator of the Idea, but may be re-assigned.
+
+     2. Initialize the project by copying the project-documentation
+        templates found in the network's Documents repository.
+
+     3. Create a project plan and description, including a milestone with
+        corresponding issues for a /Proof of Concept/ release.
+
+     4. Re-evaluate the project.
+
+**** Phase IV -- Development
+     1. Set the next Milestone & Deadline. Break the Milestone down into
+        action points / issues.
+
+     2. Work on issues.
+
+     3. Use weekly reports to highlight the status of the project in
+        relation to the plan. These reports reside in the *progress*
+        folder in the project repository, and are named "week-*n*".
+
+     4. Is the milestone hit in time for the deadline?
+	- *No* -> Evaluate for freezing
+	- *Yes* -> Re-iterate Phase IV
